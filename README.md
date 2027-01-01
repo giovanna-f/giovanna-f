@@ -1,51 +1,24 @@
-# Olá! Eu sou a Giovanna Fernandes 
+# Olá! Eu sou a Giovanna Fernandes 👋
 
-- Estudante de Sistemas de Informação – Universidade Federal de Uberlândia (UFU)  
-- Interesse em desenvolvimento de software e tecnologia  
+Estudante de **Sistemas de Informação na UFU** (Universidade Federal de Uberlândia) e técnica em **Desenvolvimento de Sistemas pelo IFTM**. Pesquiso **engenharia de software e LLMs** no PET-SI/UFU e busco minha primeira oportunidade de estágio em tecnologia.
 
-Este repositório é meu portfólio acadêmico, onde compartilho meus projetos, estudos e aprendizados na área de programação e sistemas.
+🏆 Primeira autora de artigo **Best Paper no CBSoft 2025**, sobre legibilidade de código gerado por LLMs
+🔬 Pesquisa em refinamento automático de prompts e geração de código (PET/UFU)
+👩‍🏫 Ensino programação e Python para alunos do 6º e 7º ano em projeto de extensão
+🚀 Participante do NASA Space Apps Challenge e do HackTudo
 
----
+## Tecnologias
 
-## Objetivo
-
-Desenvolver minha base técnica em programação e construção de sistemas, buscando evolução constante e preparação para o mercado de tecnologia.
-
----
-
-## Tecnologias e Ferramentas
-- HTML e CSS  
-- Linguagem C  
-- Java e js
-- Python
-- MySQL    
-- Excel e Google Sheets
-- N8N
-- PowerBI
-  
----
-
-## Em aprendizado
-- Desenvolvimento web  
-- Back-end com Java  
-- Banco de dados  
-- Estrutura de projetos de software
-- Automatização e fluxo de dados
-  
----
+**Linguagens:** Python · Java · C · C++ · C# · SQL · JavaScript · HTML · CSS
+**Ferramentas e dados:** MySQL · Power BI · n8n · Git · Excel/Google Sheets
+**Interesses:** desenvolvimento de software, automação, dados e IA aplicada
 
 ## Projetos
 
-Aqui você encontrará meus projetos acadêmicos e exercícios práticos.
-
-(https://github.com/giovanna-f/dashboard-clinica-n8n-powerbi)  
-
----
+Estou organizando meus projetos acadêmicos e pessoais aqui — em breve, repositórios com código, documentação e instruções de execução.
 
 ## Contato
 
 - LinkedIn: [linkedin.com/in/giovanna-f](https://www.linkedin.com/in/giovanna-f)
-- GitHub: https://github.com/giovanna-f
-- Email: fernandesg.8434@gmail.com
-- Telefone: +55 34 99878-4742
-
+- E-mail: fernandesg.8434@gmail.com
+- 📍 Uberlândia, MG · Inglês B2
