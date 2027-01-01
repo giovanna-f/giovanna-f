@@ -15,7 +15,18 @@ Estudante de **Sistemas de Informação na UFU** (Universidade Federal de Uberl�
 
 ## Projetos
 
-Estou organizando meus projetos acadêmicos e pessoais aqui — em breve, repositórios com código, documentação e instruções de execução.
+- 🎟️ **[sistema-eventos-pagi](https://github.com/giovanna-f/sistema-eventos-pagi)** — sistema web de gerenciamento de eventos culturais (Java, Spring MVC, JSP e MySQL), Projeto Integrador do IFTM.
+- 🏋️ **[sistema-academia-java](https://github.com/giovanna-f/sistema-academia-java)** — aplicação desktop de gerenciamento de academia (Java + Swing, arquitetura em camadas e persistência em arquivos).
+- 🪐 **[Mars Survival Guide](https://github.com/Benjamim4ppac/Mars-Survival-Guide)** — mapa offline de navegação em Marte com algoritmo A*, projeto de equipe no NASA Space Apps Challenge.
+
+## Estudos por linguagem
+
+Repositório **[estudos-programacao](https://github.com/giovanna-f/estudos-programacao)**, organizado por linguagem:
+
+- 🐍 [Python](https://github.com/giovanna-f/estudos-programacao/tree/main/python) — lógica de programação
+- ☕ [Java](https://github.com/giovanna-f/estudos-programacao/tree/main/java) — POO: herança, polimorfismo, interfaces e exceções
+- 🎵 [C#](https://github.com/giovanna-f/estudos-programacao/tree/main/c-sharp) — estrutura de dados: lista sequencial e algoritmos de ordenação
+- 🏆 [C++](https://github.com/giovanna-f/estudos-programacao/tree/main/c-plus-plus) — programação competitiva (OBI, Neps Academy e Beecrowd)
 
 ## Contato
 
